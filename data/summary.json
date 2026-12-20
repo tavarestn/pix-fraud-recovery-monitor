@@ -1,0 +1,55 @@
+{
+  "last_month": 202610,
+  "ytd_months": "jan–out",
+  "ytd_accepted": 6488116824,
+  "ytd_recovered": 855066139,
+  "ytd_rate": 13.18,
+  "ytd_not_recovered": 5633050684,
+  "ytd_no_balance_share": 54.0,
+  "previous_year_rate": 9.19,
+  "med2_before": 8.91,
+  "med2_after": 12.9,
+  "med2_months": "02–10",
+  "sim": [
+    {
+      "report_hours": 0.5,
+      "med1": 74.0,
+      "med2": 100.0
+    },
+    {
+      "report_hours": 1.0,
+      "med1": 55.7,
+      "med2": 100.0
+    },
+    {
+      "report_hours": 2.0,
+      "med1": 32.9,
+      "med2": 99.5
+    },
+    {
+      "report_hours": 4.0,
+      "med1": 15.4,
+      "med2": 94.1
+    },
+    {
+      "report_hours": 8.0,
+      "med1": 9.4,
+      "med2": 67.8
+    },
+    {
+      "report_hours": 24.0,
+      "med1": 9.0,
+      "med2": 31.8
+    },
+    {
+      "report_hours": 48.0,
+      "med1": 9.0,
+      "med2": 31.4
+    },
+    {
+      "report_hours": 72.0,
+      "med1": 9.0,
+      "med2": 31.4
+    }
+  ]
+}
